@@ -1,0 +1,31 @@
+metric,value
+Top-5 overlap (0-5),3.640 ± 1.139
+Top-1 agreement (%),32
+Sign agreement in common top-5 features (%),98
+Spearman correlation of |importance|,0.710 ± 0.142
+LIME 10-seed Jaccard (top-5),0.812 ± 0.127
+Noise 1%: samples removed (class changed),0 / 50
+Noise 1%: SHAP Jaccard,0.900 ± 0.154
+Noise 1%: LIME Jaccard,0.748 ± 0.203
+Noise 3%: samples removed (class changed),2 / 50
+Noise 3%: SHAP Jaccard,0.836 ± 0.202
+Noise 3%: LIME Jaccard,0.642 ± 0.245
+Noise 5%: samples removed (class changed),1 / 50
+Noise 5%: SHAP Jaccard,0.740 ± 0.235
+Noise 5%: LIME Jaccard,0.614 ± 0.186
+"Fidelity SHAP: prob. drop, top-3",0.180 ± 0.114
+"Fidelity SHAP: prob. drop, 3 random",0.029 ± 0.020
+"Fidelity SHAP: prob. drop, top-3 + correlated group",0.241 ± 0.144
+"Fidelity SHAP: prob. drop, random group of same size",0.068 ± 0.032
+Fidelity SHAP: mean group size,7.0
+"Fidelity LIME: prob. drop, top-3",0.151 ± 0.112
+"Fidelity LIME: prob. drop, 3 random",0.027 ± 0.017
+"Fidelity LIME: prob. drop, top-3 + correlated group",0.219 ± 0.149
+"Fidelity LIME: prob. drop, random group of same size",0.071 ± 0.041
+Fidelity LIME: mean group size,6.9
+"Time per explanation, SHAP (ms)",2.3
+"Time per explanation, LIME (ms)",97.2
+"Synthetic logreg: x1-x3 all in top-3, SHAP (%)",78
+"Synthetic logreg: x1-x3 all in top-3, LIME (%)",96
+"Synthetic rf: x1-x3 all in top-3, SHAP (%)",66
+"Synthetic rf: x1-x3 all in top-3, LIME (%)",82
